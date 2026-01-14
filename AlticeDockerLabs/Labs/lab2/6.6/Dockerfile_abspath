@@ -1,0 +1,9 @@
+FROM alpine:3.9.3
+LABEL maintainer="Altice"
+
+WORKDIR /opt
+RUN echo "Welcome to Altice Labs" > opt.txt
+WORKDIR /opt/folder1
+RUN echo "Text to file in folder 1" > folder1.txt
+WORKDIR /opt/folder2
+RUN echo "Text to file in folder 2" > folder2.txt  

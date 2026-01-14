@@ -1,0 +1,10 @@
+FROM alpine:3.9.3
+LABEL maintainer="Altice"
+
+WORKDIR /opt
+RUN echo "Welcome to Altice Labs" > opt.txt
+WORKDIR folder1
+RUN echo "Welcome to Altice Labs" > folder1.txt
+WORKDIR folder2
+RUN echo "Welcome to Altice Labs" > folder2.txt
+

@@ -1,0 +1,6 @@
+FROM alpine:3.9.3
+LABEL maintainer="Altice"
+
+ENV DIRPATH=/myfolder
+WORKDIR $DIRPATH
+

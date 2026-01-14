@@ -1,0 +1,11 @@
+services:
+  customNginx:
+    build:
+      context: .
+      dockerfile: nginx/Dockerfile_nginx
+    image: [username]/custom_nginx_alticelabs:v1
+  customHttpd:
+    build:
+      context: .
+      dockerfile: httpd/Dockerfile_httpd
+    image: [username]]/custom_httpd_alticelabs:v1

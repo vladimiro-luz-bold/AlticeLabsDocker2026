@@ -1,0 +1,5 @@
+FROM alpine:3.6
+LABEL maintainer="Altice"
+
+ENTRYPOINT echo "Hi, your ENTRYPOINT instruction in Shell Form !"
+
